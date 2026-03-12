@@ -20,10 +20,6 @@ Explore a vast collection of random questions on various topics. Choose your pre
 
 QGenius provides a personalized learning experience by allowing you to customize your question downloads. Select your preferred topic, subtopic, and desired difficulty level, and our platform will generate a tailored set of questions for you to download. These questions are designed to help you efficiently enhance your knowledge or boost your interview readiness.
 
-## How our website works ?
-
-[![QGenius Website Demo](https://img.youtube.com/vi/6sA8MJHVv6k/0.jpg)](https://www.youtube.com/watch?v=6sA8MJHVv6k)
-
 ## Technologies Used
 
 - Frontend: React
